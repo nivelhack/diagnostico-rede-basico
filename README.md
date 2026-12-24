@@ -1,1 +1,0 @@
-# diagnostico-rede-basico
